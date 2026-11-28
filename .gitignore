@@ -1,0 +1,13 @@
+cat >> .gitignore <<'EOF'
+
+# Eclipse workspace
+/.metadata/
+**/.metadata/
+
+# Maven build files
+**/target/
+
+# React dependencies and build files
+bibliotech-frontend/node_modules/
+bibliotech-frontend/dist/
+EOF
